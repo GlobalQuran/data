@@ -63,7 +63,7 @@ Following is the example on how it should look like in the end of the data file
 Audio
 -----
 
-The audio files themselves live in the audio bucket (`audio.globalquran.com`), not here. This folder holds **one small YAML file per reciter** (`Audio/<id>.yml`, id like `ar.alafasy` = language code + reciter, lower case) that describes it and lists every variant that exists. Pushing a change creates or updates the reciter in the database. `#` comments are allowed and ignored.
+The audio files themselves live in the audio bucket (`audio.globalquran.com`), not here. This folder holds **one small YAML file per reciter** (`Audio/<id>.yml`, id like `ar.alafasy` = language code + reciter, lower case) that describes it and lists every variant that exists. Pushing a change creates or updates the reciter in the database. `#` comments are allowed and ignored. A spoken translation has its own id ending in `-voice` (`fr.rashid-voice` reads the `fr.rashid` text): an id belongs to one text or one reciter, never both.
 
 ```yaml
 id: ar.alafasy                  # must match the file name
@@ -565,38 +565,38 @@ Every reciter with each format, bit rate and mode it has. Click a link to listen
 | `ar.yassersarhaneldeeb` | Yasser Sarhan el-Deeb | Arabic | mp3 | 128 kbps | surahbysurah | draft | [Al-Fatihah](https://audio.globalquran.com/ar.yassersarhaneldeeb/mp3/128kbs/surah/1.mp3) |
 | `ar.yousufalshoaey` | Yousuf ash-Shoaey | Arabic | mp3 | 128 kbps | surahbysurah | draft | [Al-Fatihah](https://audio.globalquran.com/ar.yousufalshoaey/mp3/128kbs/surah/1.mp3) |
 | `ar.yousufbinnoahahmad` | Yousuf bin Noah Ahmad | Arabic | mp3 | 128 kbps | surahbysurah | draft | [Al-Fatihah](https://audio.globalquran.com/ar.yousufbinnoahahmad/mp3/128kbs/surah/1.mp3) |
-| `as.rafeeq` | Rafiqul Islam Habibur-Rahman | Assamese | mp3 | 192 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/as.rafeeq/mp3/192kbs/1.mp3) |
+| `as.rafeeq-voice` | Rafiqul Islam Habibur-Rahman | Assamese | mp3 | 192 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/as.rafeeq/mp3/192kbs/1.mp3) |
 | `az.balayev` | Balayev · Balayev | Azerbaijani | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/az.balayev/mp3/128kbs/1.mp3) |
-| `az.musayev` | Ali Khan Musayev | Azerbaijani | mp3 | 120 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/az.musayev/mp3/120kbs/1.mp3) |
-| `bs.korkut` | Besim Korkut · Besim Korkut | Bosnian | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/bs.korkut/mp3/128kbs/1.mp3) |
+| `az.musayev-voice` | Ali Khan Musayev | Azerbaijani | mp3 | 120 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/az.musayev/mp3/120kbs/1.mp3) |
+| `bs.korkut-voice` | Besim Korkut · Besim Korkut | Bosnian | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/bs.korkut/mp3/128kbs/1.mp3) |
 | `en.alafasywalk` | Mishary Rashid Alafasy with Saheeh International translation (Ibrahim Walk) | English | mp3 | 128 kbps | surahbysurah | draft | [Al-Fatihah](https://audio.globalquran.com/en.alafasywalk/mp3/128kbs/surah/1.mp3) |
 | `en.ayyubmuhsinkhan` | Muhammad Ayyub with Muhsin Khan translation (Mikaal Waters) | English | mp3 | 128 kbps | surahbysurah | draft | [Al-Fatihah](https://audio.globalquran.com/en.ayyubmuhsinkhan/mp3/128kbs/surah/1.mp3) |
 | `en.basfarwalk` | Abdullah Basfar and Ibrahim Walk | English | mp3 | 192 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/en.basfarwalk/mp3/192kbs/1.mp3) |
-| `en.rwwad` | Rowwad Translation Center | English | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/en.rwwad/mp3/128kbs/1.mp3) |
+| `en.rwwad-voice` | Rowwad Translation Center | English | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/en.rwwad/mp3/128kbs/1.mp3) |
 | `en.sudaisshuraympickthall` | Sudais & Shuraym with Pickthall translation (Aslam Athar) | English | mp3 | 128 kbps | surahbysurah | draft | [Al-Fatihah](https://audio.globalquran.com/en.sudaisshuraympickthall/mp3/128kbs/surah/1.mp3) |
 | `en.walk` | Ibrahim Walk | English | mp3 | 192 kbps | versebyverse | active | [Bismillah (1:1)](https://audio.globalquran.com/en.walk/mp3/192kbs/1.mp3) |
 | `fa.hedayatfarfooladvand` | Fooladvand - Hedayatfar · فولادوند - هدایت‌فر | Persian | mp3 | 40 kbps | versebyverse | active | [Bismillah (1:1)](https://audio.globalquran.com/fa.hedayatfarfooladvand/mp3/40kbs/1.mp3) |
-| `fa.ih` | Rowwad Translation Center | Persian | mp3 | 160 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/fa.ih/mp3/160kbs/1.mp3) |
+| `fa.ih-voice` | Rowwad Translation Center | Persian | mp3 | 160 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/fa.ih/mp3/160kbs/1.mp3) |
 | `fa.kabirimakarem` | Makarem - Kabiri  · مکارم - کبیری | Persian | mp3 | 16 kbps | versebyverse | active | [Bismillah (1:1)](https://audio.globalquran.com/fa.kabirimakarem/mp3/16kbs/1.mp3) |
 | `fr.leclerc` | Youssouf Leclerc · Youssouf Leclerc | French | mp3 | 128 kbps | versebyverse | active | [Bismillah (1:1)](https://audio.globalquran.com/fr.leclerc/mp3/128kbs/1.mp3) |
 | `fr.lesaintcorantraduitenfrancais` | Le Saint Coran traduit en français | French | mp3 | 128 kbps | surahbysurah | draft | [Al-Fatihah](https://audio.globalquran.com/fr.lesaintcorantraduitenfrancais/mp3/128kbs/surah/1.mp3) |
-| `fr.rashid` | Rachid Maach | French | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/fr.rashid/mp3/128kbs/1.mp3) |
+| `fr.rashid-voice` | Rachid Maach | French | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/fr.rashid/mp3/128kbs/1.mp3) |
 | `kk.altai` | Khalifah Altai · Халифа Алтай | Kazakh | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/kk.altai/mp3/128kbs/1.mp3) |
 | `my.hashimtinmyint` | Hashim Tin Myint | Burmese | mp3 | 96 kbps | surahbysurah | draft | [Al-Fatihah](https://audio.globalquran.com/my.hashimtinmyint/mp3/96kbs/surah/1.mp3) |
-| `nl.center` | Rowwad Translation Center | Dutch | mp3 | 64 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/nl.center/mp3/64kbs/1.mp3) |
-| `pt.nasr` | Helmi Nasr | Portuguese | mp3 | 64 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/pt.nasr/mp3/64kbs/1.mp3) |
-| `ru.kuliev` | Elmir Kuliev · Эльмир Кулиев | Russian | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/ru.kuliev/mp3/128kbs/1.mp3) |
+| `nl.center-voice` | Rowwad Translation Center | Dutch | mp3 | 64 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/nl.center/mp3/64kbs/1.mp3) |
+| `pt.nasr-voice` | Helmi Nasr | Portuguese | mp3 | 64 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/pt.nasr/mp3/64kbs/1.mp3) |
+| `ru.kuliev-voice` | Elmir Kuliev · Эльмир Кулиев | Russian | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/ru.kuliev/mp3/128kbs/1.mp3) |
 | `ru.kuliev2` | Elmir Kuliev (second reading) · Эльмир Кулиев (второе прочтение) | Russian | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/ru.kuliev2/mp3/128kbs/1.mp3) |
-| `si.mahir` | Rowwad Translation Center | Sinhalese | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/si.mahir/mp3/128kbs/1.mp3) |
-| `so.yacob` | Abdullah Hasan Yaqoub | Somali | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/so.yacob/mp3/128kbs/1.mp3) |
-| `ta.omarbrief` | Omar Sharif - Abridged Version | Tamil | mp3 | 192 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/ta.omarbrief/mp3/192kbs/1.mp3) |
-| `tl.rwwad` | Rowwad Translation Center | Tagalog | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/tl.rwwad/mp3/128kbs/1.mp3) |
-| `tr.diyanet` | Diyanet Vakfi · Diyanet Vakfı | Turkish | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/tr.diyanet/mp3/128kbs/1.mp3) |
+| `si.mahir-voice` | Rowwad Translation Center | Sinhalese | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/si.mahir/mp3/128kbs/1.mp3) |
+| `so.yacob-voice` | Abdullah Hasan Yaqoub | Somali | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/so.yacob/mp3/128kbs/1.mp3) |
+| `ta.omarbrief-voice` | Omar Sharif - Abridged Version | Tamil | mp3 | 192 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/ta.omarbrief/mp3/192kbs/1.mp3) |
+| `tl.rwwad-voice` | Rowwad Translation Center | Tagalog | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/tl.rwwad/mp3/128kbs/1.mp3) |
+| `tr.diyanet-voice` | Diyanet Vakfi · Diyanet Vakfı | Turkish | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/tr.diyanet/mp3/128kbs/1.mp3) |
 | `ur.hashmi` | Farhat Hashmi (word for word) · فرحت ہاشمی | Urdu | mp3 | 32 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/ur.hashmi/mp3/32kbs/1.mp3) |
 | `ur.khan` | Shamshad Ali Khan · شمشاد علی خان | Urdu | mp3 | 64 kbps | versebyverse | active | [Bismillah (1:1)](https://audio.globalquran.com/ur.khan/mp3/64kbs/1.mp3) |
-| `uz.sodik` | Muhammad Sodik Muhammad Yusuf · Мухаммад Содик Мухаммад Юсуф | Uzbek | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/uz.sodik/mp3/128kbs/1.mp3) |
-| `vi.rwwad` | Rowwad Translation Center | Vietnamese | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/vi.rwwad/mp3/128kbs/1.mp3) |
+| `uz.sodik-voice` | Muhammad Sodik Muhammad Yusuf · Мухаммад Содик Мухаммад Юсуф | Uzbek | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/uz.sodik/mp3/128kbs/1.mp3) |
+| `vi.rwwad-voice` | Rowwad Translation Center | Vietnamese | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/vi.rwwad/mp3/128kbs/1.mp3) |
 | `zh.chinese` | Chinese · 中文 | Chinese | mp3 | 128 kbps | versebyverse | active | [Bismillah (1:1)](https://audio.globalquran.com/zh.chinese/mp3/128kbs/1.mp3) |
-| `zh.suliman` | Muhammad Suleiman | Chinese | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/zh.suliman/mp3/128kbs/1.mp3) |
+| `zh.suliman-voice` | Muhammad Suleiman | Chinese | mp3 | 128 kbps | versebyverse | draft | [Bismillah (1:1)](https://audio.globalquran.com/zh.suliman/mp3/128kbs/1.mp3) |
 
 <!-- LISTS:END -->

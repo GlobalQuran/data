@@ -1,5 +1,5 @@
-# Audio reciter as.rafeeq. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: as.rafeeq
+# Audio reciter as.rafeeq-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: as.rafeeq-voice
 name: "Rafiqul Islam Habibur-Rahman"
 language: Assamese
 description: "Spoken translation (Assamese) to go with the as.rafeeq text. Translated by Rafiqul Islam Habibur-Rahman"
@@ -7,6 +7,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: as.rafeeq/mp3/192kbs/
     kbs: 192
     mode: versebyverse
     status: draft

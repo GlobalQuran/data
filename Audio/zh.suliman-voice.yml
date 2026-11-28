@@ -1,5 +1,5 @@
-# Audio reciter zh.suliman. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: zh.suliman
+# Audio reciter zh.suliman-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: zh.suliman-voice
 name: "Muhammad Suleiman"
 language: Chinese
 description: "Spoken translation (Chinese) to go with the zh.suliman text. Translated by Muhammad Makeen. Reviewed by Muhammad Sulaiman and other language experts"
@@ -7,6 +7,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: zh.suliman/mp3/128kbs/
     kbs: 128
     mode: versebyverse
     status: draft

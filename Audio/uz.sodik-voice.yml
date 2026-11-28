@@ -1,5 +1,5 @@
-# Audio reciter uz.sodik. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: uz.sodik
+# Audio reciter uz.sodik-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: uz.sodik-voice
 name: "Muhammad Sodik Muhammad Yusuf"
 native_name: "Мухаммад Содик Мухаммад Юсуф"
 language: Uzbek
@@ -10,6 +10,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: uz.sodik/mp3/128kbs/
     kbs: 128
     mode: versebyverse
     status: draft

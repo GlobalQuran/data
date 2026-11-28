@@ -1,5 +1,5 @@
-# Audio reciter pt.nasr. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: pt.nasr
+# Audio reciter pt.nasr-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: pt.nasr-voice
 name: "Helmi Nasr"
 language: Portuguese
 description: "Spoken translation (Portuguese) to go with the pt.nasr text. Translated by Dr. Helmi Nasr, developed under the supervision of Rowwad Translation Center"
@@ -7,6 +7,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: pt.nasr/mp3/64kbs/
     kbs: 64
     mode: versebyverse
     status: draft

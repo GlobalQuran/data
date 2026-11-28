@@ -1,5 +1,5 @@
-# Audio reciter nl.center. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: nl.center
+# Audio reciter nl.center-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: nl.center-voice
 name: "Rowwad Translation Center"
 language: Dutch
 description: "Spoken translation (Dutch) to go with the nl.center text. Issued by the Dutch Islamic Center and developed under the supervision of Rowwad Translation Center"
@@ -7,6 +7,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: nl.center/mp3/64kbs/
     kbs: 64
     mode: versebyverse
     status: draft

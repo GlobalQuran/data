@@ -1,5 +1,5 @@
-# Audio reciter az.musayev. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: az.musayev
+# Audio reciter az.musayev-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: az.musayev-voice
 name: "Ali Khan Musayev"
 language: Azerbaijani
 description: "Spoken translation (Azerbaijani) to go with the az.musayev text. Translated by Ali Khan Musayev, developed under the supervision of the Rowwad Translation Center. The original translation is available for the purpose of expressing opinion, evaluation, and continuous development."
@@ -7,6 +7,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: az.musayev/mp3/120kbs/
     kbs: 120
     mode: versebyverse
     status: draft

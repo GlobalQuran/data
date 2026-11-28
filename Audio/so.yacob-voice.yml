@@ -1,5 +1,5 @@
-# Audio reciter so.yacob. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: so.yacob
+# Audio reciter so.yacob-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: so.yacob-voice
 name: "Abdullah Hasan Yaqoub"
 language: Somali
 description: "Spoken translation (Somali) to go with the so.yacob text. Translated by Abdullah Hasan Yaqoub"
@@ -7,6 +7,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: so.yacob/mp3/128kbs/
     kbs: 128
     mode: versebyverse
     status: draft

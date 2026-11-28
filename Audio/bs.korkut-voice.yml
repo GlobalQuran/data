@@ -1,5 +1,5 @@
-# Audio reciter bs.korkut. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: bs.korkut
+# Audio reciter bs.korkut-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: bs.korkut-voice
 name: "Besim Korkut"
 native_name: "Besim Korkut"
 language: Bosnian
@@ -10,6 +10,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: bs.korkut/mp3/128kbs/
     kbs: 128
     mode: versebyverse
     status: draft

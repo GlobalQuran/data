@@ -1,5 +1,5 @@
-# Audio reciter tr.diyanet. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: tr.diyanet
+# Audio reciter tr.diyanet-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: tr.diyanet-voice
 name: "Diyanet Vakfi"
 native_name: "Diyanet Vakfı"
 language: Turkish
@@ -9,6 +9,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: tr.diyanet/mp3/128kbs/
     kbs: 128
     mode: versebyverse
     status: draft

@@ -1,5 +1,5 @@
-# Audio reciter fr.rashid. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: fr.rashid
+# Audio reciter fr.rashid-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: fr.rashid-voice
 name: "Rachid Maach"
 language: French
 description: "Spoken translation (French) to go with the fr.rashid text. Translated by Rashid Ma’ash"
@@ -7,6 +7,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: fr.rashid/mp3/128kbs/
     kbs: 128
     mode: versebyverse
     status: draft

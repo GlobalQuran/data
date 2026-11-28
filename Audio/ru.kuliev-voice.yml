@@ -1,5 +1,5 @@
-# Audio reciter ru.kuliev. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: ru.kuliev
+# Audio reciter ru.kuliev-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: ru.kuliev-voice
 name: "Elmir Kuliev"
 native_name: "Эльмир Кулиев"
 language: Russian
@@ -8,6 +8,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: ru.kuliev/mp3/128kbs/
     kbs: 128
     mode: versebyverse
     status: draft

@@ -1,5 +1,5 @@
-# Audio reciter vi.rwwad. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
-id: vi.rwwad
+# Audio reciter vi.rwwad-voice. Files live in the audio bucket (audio.globalquran.com), see README.md > Audio.
+id: vi.rwwad-voice
 name: "Rowwad Translation Center"
 language: Vietnamese
 description: "Spoken translation (Vietnamese) to go with the vi.rwwad text. Translated by the team of the Rowwad Translation Center, in cooperation with the Rabwah Dawah Association, the Islamic Content Service Association in Languages, and the IslamHouse.com website."
@@ -7,6 +7,7 @@ status: draft
 default: no
 variants:
   - format: mp3
+    path: vi.rwwad/mp3/128kbs/
     kbs: 128
     mode: versebyverse
     status: draft
